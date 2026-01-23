@@ -275,7 +275,7 @@ export default function CareersForm({ onClose }: CareersFormProps) {
             <button
               type="submit"
               disabled={isLoading}
-              className="flex-1 rounded-lg bg-accent px-6 py-3 font-semibold text-primary transition-all hover:shadow-lg hover:shadow-accent/20 disabled:opacity-50 disabled:cursor-not-allowed"
+              className="flex-1 rounded-lg bg-accent px-6 py-3 font-semibold text-black transition-all hover:shadow-lg hover:shadow-accent/20 disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {isLoading ? 'Submitting...' : 'Submit Application'}
             </button>
