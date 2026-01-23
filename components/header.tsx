@@ -124,7 +124,7 @@ export default function Header() {
             </Link>
             <Link
               href="/careers"
-              className="mt-2 inline-flex items-center justify-center rounded-lg bg-accent px-6 py-2 text-sm font-semibold text-primary"
+              className="mt-2 inline-flex items-center justify-center rounded-lg bg-accent px-6 py-2 text-black font-semibold text-black"
               onClick={() => setIsOpen(false)}
             >
               Join Us
