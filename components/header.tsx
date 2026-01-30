@@ -51,6 +51,12 @@ export default function Header() {
               Expertise
             </Link>
             <Link
+              href="/preview"
+              className="text-sm font-medium text-foreground/70 transition-colors hover:text-accent"
+            >
+              Preview
+            </Link>
+            <Link
               href="/careers"
               className="text-sm font-medium text-foreground/70 transition-colors hover:text-accent"
             >
@@ -107,6 +113,13 @@ export default function Header() {
               onClick={() => setIsOpen(false)}
             >
               Expertise
+            </Link>
+            <Link
+              href="/preview"
+              className="text-sm font-medium text-foreground/70 transition-colors hover:text-accent"
+              onClick={() => setIsOpen(false)}
+            >
+              Preview
             </Link>
             <Link
               href="/careers"
